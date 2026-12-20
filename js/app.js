@@ -198,17 +198,24 @@
 
   function buildCustomRow(i) {
     const key = "c" + i;
-    const input = el("input", {
-      type: "text", class: "custom-name", placeholder: "Muu kohde – nimi", "aria-label": "Muun kohteen nimi",
+    // Monirivinen nimikenttä: teksti rivittyy kuten muiden kohteiden nimet
+    const input = el("textarea", {
+      class: "custom-name", rows: "1", placeholder: "Muu kohde – nimi", "aria-label": "Muun kohteen nimi",
     });
     input.value = state.custom[i].name || "";
+    const fit = () => { input.style.height = "auto"; input.style.height = input.scrollHeight + "px"; };
     const del = el("button", { type: "button", class: "del-btn", title: "Poista kohde", "aria-label": "Poista kohde", text: "🗑" });
     const row = buildRow(key, input, state.custom[i].name || "muu");
-    row._refs.text.appendChild(del);
+    // Kuvakkeet allekkain, jotta nimelle jää tilaa eivätkä laskurisarakkeet siirry
+    const icons = el("div", { class: "r-icons" }, [row._refs.noteBtn, del]);
+    row._refs.text.appendChild(icons);
     row.classList.add("custom");
+    input.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); input.blur(); } });
     input.addEventListener("input", () => {
+      if (/\n/.test(input.value)) input.value = input.value.replace(/\s*\n\s*/g, " ");
       state.custom[i].name = input.value;
       row._search = normalize(input.value + " muu muut");
+      fit();
       save();
     });
     del.addEventListener("click", () => {
@@ -219,6 +226,7 @@
       renderAll();
     });
     updateRow(row);
+    requestAnimationFrame(fit);
     return row;
   }
 
@@ -235,7 +243,7 @@
     renderAll();
     const rows = rowsEl.querySelectorAll(".r.custom");
     const last = rows[rows.length - 1];
-    if (last) last.querySelector("input.custom-name").focus();
+    if (last) last.querySelector(".custom-name").focus();
   });
 
   // ---------- Napautus (+1) ja pitkä painallus (−1) ----------
