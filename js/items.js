@@ -1,0 +1,36 @@
+// TR-mittarin tarkistettavat asiat. `row` = rivinumero Excel-pohjassa (template/tr-mittari-pohja.xlsx).
+window.TR_ITEMS = [
+  { id: 1, row: 16, text: "Ovet, oven kahvat ja ovipielet" },
+  { id: 2, row: 17, text: "Valokatkaisimet" },
+  { id: 3, row: 18, text: "Välilasit ja lasipinnat" },
+  { id: 4, row: 19, text: "Seinäpinnat, patterit ja venttiilit" },
+  { id: 5, row: 20, text: "Työpöydät, ruokapöydät ja valvomopöydät" },
+  { id: 6, row: 21, text: "Työtuolit, ruokailutilan tuolit ja pukutilan penkit" },
+  { id: 7, row: 22, text: "Roska-astioiden siisteys" },
+  { id: 8, row: 23, text: "Puhelimet, ATK-laitteiden päällipinnat, Atk-listat ja ikkunalaudat" },
+  { id: 9, row: 24, text: "Tasot ja hyllyt" },
+  { id: 10, row: 25, text: "Tilanjakajat (sermit) kaappien pystypinnat, kaappien ylätasot" },
+  { id: 11, row: 26, text: "Astianpesuallas, hana" },
+  { id: 12, row: 27, text: "Astiakaapistojen pysty- ja sisäpinnat. Laatikostojen pinnat" },
+  { id: 13, row: 28, text: "Jääkaapit, mikroaaltouunit, liedet sekä uunit" },
+  { id: 14, row: 29, text: "Alavalaisimet, peilit ja peilihyllyt" },
+  { id: 15, row: 30, text: "Pesualtaat, hanat ja käsisuihkut" },
+  { id: 16, row: 31, text: "Suihkuseinät ja suihkukalusto" },
+  { id: 17, row: 32, text: "Alapinnat ja putket, valaisimet" },
+  { id: 18, row: 33, text: "WC-istuimet ja pisuaarit" },
+  { id: 19, row: 34, text: "Lattiakaivot" },
+  { id: 20, row: 35, text: "Sauna (lauteet, sanko ja kauha)" },
+  { id: 21, row: 36, text: "Kuivauskaappien pinnat ja lattia" },
+  { id: 22, row: 37, text: "Lattiapinta siisti, hoidettu/vahattu" },
+  { id: 23, row: 38, text: "Portaikot, tasanteet, kaiteet" },
+  { id: 24, row: 39, text: "Tekstiili- ja tuulikaapin matot" },
+  { section: "Tarviketäydennykset", row: 40 },
+  { id: 25, row: 41, text: "Kone- ja käsitiskiaineet, tiskiharjat sekä pöytäpyyhkeet" },
+  { id: 26, row: 42, text: "Käsipesuaineet, suihkushampoot ja telineet" },
+  { id: 27, row: 43, text: "Kosteus- sekä suojavoiteet ja telineet" },
+  { id: 28, row: 44, text: "WC-paperit ja telineet" },
+  { id: 29, row: 45, text: "Käsipaperit ja telineet" },
+];
+
+// "Muut"-kohteet: käyttäjä voi lisätä enintään kaksi omaa kohdetta (pohjan rivit 46–47).
+window.TR_CUSTOM_ROWS = [46, 47];
