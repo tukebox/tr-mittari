@@ -1,17 +1,17 @@
 # TR-mittari – Toimitilojen puhtaanapidon laatu
 
-Puhelimelle suunniteltu verkkolomake TR-mittarin täyttämiseen kierroksen aikana. Valmiin lomakkeen voi viedä Excel-tiedostoksi (samaan pohjaan kuin ennenkin) ja PDF-tiedostoksi.
+Puhelimelle suunniteltu verkkolomake TR-mittarin täyttämiseen kierroksen aikana. Valmiin lomakkeen voi viedä Excel-tiedostoksi ja PDF-tiedostoksi.
 
 ## Käyttö
 
 1. Täytä päivämäärä, rakennus/kohde ja osallistujat.
 2. Kierroksella **napauta** vihreää (Kunnossa) tai punaista (Ei kunnossa) laskuria, niin havainto kirjautuu (+1).
    **Pidä laskuria pohjassa**, niin luku pienenee (−1).
-3. 📝-painikkeella voit kirjoittaa kohtaan *Muut huomiot*.
+3. 📝-painikkeella voit kirjoittaa kohtaan huomioita laadusta.
 4. Hakukentällä löydät tarkistettavan asian nopeasti (esim. "suihku" tai "lattia" tai kohdan numero).
 5. Yhteensä-luvut ja TR-indeksi (kunnossa ÷ kaikki havainnot) lasketaan automaattisesti.
 6. Lopuksi paina **Vie Exceliin** ja/tai **Vie PDF:ksi**. Tiedostot latautuvat puhelimen Lataukset-kansioon.
-7. **Uusi lomake** tyhjentää lomakkeen seuraavaa kierrosta varten. Osallistujat säilyvät.
+7. **Uusi lomake** tyhjentää lomakkeen seuraavaa kierrosta varten.
 
 Lomake tallentuu automaattisesti puhelimen selaimeen. Keskeneräinen kierros ei häviä, vaikka sivu suljettaisiin.
 Tietoja ei lähetetä mihinkään palvelimelle.
