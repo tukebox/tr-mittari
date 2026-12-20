@@ -1,6 +1,6 @@
 # TR-mittari – Toimitilojen puhtaanapidon laatu
 
-Puhelimelle suunniteltu verkkolomake TR-mittarin täyttämiseen kierroksen aikana. Valmiin lomakkeen voi viedä Excel-tiedostoksi ja PDF-tiedostoksi.
+Puhelimelle suunniteltu verkkolomake TR-mittarin täyttämiseen laatukierroksen aikana. Valmiin lomakkeen voi viedä Excel-tiedostoksi ja PDF-tiedostoksi.
 
 ## Käyttö
 
